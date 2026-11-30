@@ -1,7 +1,7 @@
 # Steam Game Review Prediction
 
 Machine Learning course project, University of Lahore.
-Authors: Muhammad Ashhad, Urneeb Kashif (Group XX)
+Authors: Muhammad Ashhad, Urneeb Kashif 
 
 ## Problem
 Predict a Steam game's overall review class (**Positive / Mixed / Negative**) from Steam store
